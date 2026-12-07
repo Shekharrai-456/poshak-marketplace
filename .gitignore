@@ -1,20 +1,39 @@
-# Local docs
-document/
-
 # Dependencies
 node_modules/
 
-# Environment variables
+# Environment variables and secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 
-# Build outputs
+# Build output
 .next/
+out/
 dist/
 build/
+coverage/
+.turbo/
 
-# Logs & OS
+# Generated files
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local tooling and operating system files
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+*.swp
+
+# Deployment
+.vercel/
+
+# Local documentation
+document/
